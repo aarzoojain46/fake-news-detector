@@ -1,0 +1,82 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.bg-gradient {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    min-height: 100vh;
+    width: 100%;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 8px 32px rgba(74, 58, 255, 0.1);
+    transition: box-shadow 0.2s;
+}
+
+.glass-card:hover {
+    box-shadow: 0 12px 36px rgba(74, 58, 255, 0.25);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.custom-alert {
+    border-radius: 8px;
+    font-size: 1.1rem;
+    border: none;
+}
+
+.alert-real {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.alert-fake {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.badge-REAL {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #fff;
+    font-size: 1rem;
+    padding: 0.5em 1em;
+    margin-right: 0.5em;
+}
+
+.badge-FAKE {
+    background: linear-gradient(90deg, #fa709a 0%, #fee140 100%);
+    color: #fff;
+    font-size: 1rem;
+    padding: 0.5em 1em;
+    margin-right: 0.5em;
+}
+
+.headline-link {
+    text-decoration: none;
+    color: #2575fc;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.headline-link:hover {
+    color: #6a11cb;
+    text-decoration: underline;
+}
+
+.fact-check {
+    font-size: 0.95rem;
+}
+
+footer {
+    letter-spacing: 0.05em;
+}
