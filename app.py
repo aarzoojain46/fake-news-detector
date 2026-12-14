@@ -26,7 +26,7 @@ def predict(text):
 
 
 def fact_check_google(headline):
-    api_key = 'AIzaSyD_-KjTL21JylmLu3hgoOLKX_l-mLmN3hs'  
+    api_key = 'your-api-key'  
     endpoint = "https://factchecktools.googleapis.com/v1alpha1/claims:search"
     params = {
         'query': headline,
@@ -70,7 +70,7 @@ def index():
 # News route with fact-check and country switch
 @app.route('/news', methods=['GET'])
 def news():
-    news_api_key = 'ab1d0d9353db4ab5bdab7dcb29ef97d7'  
+    news_api_key = 'api-key'  
     country = request.args.get('country', 'us')
     url = f'https://newsapi.org/v2/top-headlines?country={country}&pageSize=10&apiKey={news_api_key}'
 
